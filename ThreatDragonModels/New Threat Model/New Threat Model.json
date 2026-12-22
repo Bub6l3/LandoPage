@@ -4,7 +4,7 @@
   "released_at": "2026-12-22",
   "summary": {
     "title": "New Threat Model",
-    "owner": "",
+    "owner": "me",
     "description": "",
     "id": 0
   },
@@ -264,9 +264,18 @@
             }
           }
         ]
+      },
+      {
+        "id": 1,
+        "title": "New STRIDE diagram",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": []
       }
     ],
-    "diagramTop": 1,
+    "diagramTop": 2,
     "reviewer": "",
     "threatTop": 0
   }
